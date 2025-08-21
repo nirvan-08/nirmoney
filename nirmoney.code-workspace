@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../analytics"
+		},
+		{
+			"path": "../budget-planner"
+		},
+		{
+			"path": "../expense-tracker"
+		},
+		{
+			"path": "../profile"
+		},
+		{
+			"path": "../../../../../nirmoney-backend"
+		}
+	]
+}
